@@ -22,3 +22,7 @@ renders/
 .DS_Store
 .vscode/
 .idea/
+
+# build output
+dist/
+dist-demo/
