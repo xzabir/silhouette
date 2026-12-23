@@ -1,0 +1,24 @@
+# dependencies
+node_modules/
+
+# logs
+*.log
+npm-debug.log*
+
+# test / coverage output
+coverage/
+
+# local plates and renders — footage does not belong in git
+plates/
+renders/
+*.mp4
+*.mov
+*.png
+*.jpg
+!examples/*.png
+!examples/*.jpg
+
+# editor / OS noise
+.DS_Store
+.vscode/
+.idea/
